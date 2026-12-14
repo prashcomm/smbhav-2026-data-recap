@@ -1,0 +1,1199 @@
+{
+"rows": [
+{
+"booth": "AHA",
+"hour": 9,
+"visits": 16
+},
+{
+"booth": "AHA",
+"hour": 10,
+"visits": 45
+},
+{
+"booth": "AHA",
+"hour": 11,
+"visits": 64
+},
+{
+"booth": "AHA",
+"hour": 12,
+"visits": 53
+},
+{
+"booth": "AHA",
+"hour": 13,
+"visits": 45
+},
+{
+"booth": "AHA",
+"hour": 14,
+"visits": 61
+},
+{
+"booth": "AHA",
+"hour": 15,
+"visits": 39
+},
+{
+"booth": "AHA",
+"hour": 16,
+"visits": 30
+},
+{
+"booth": "AHA",
+"hour": 17,
+"visits": 9
+},
+{
+"booth": "AHA",
+"hour": 18,
+"visits": 9
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 8,
+"visits": 10
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 9,
+"visits": 35
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 10,
+"visits": 38
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 11,
+"visits": 51
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 12,
+"visits": 52
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 13,
+"visits": 85
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 14,
+"visits": 64
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 15,
+"visits": 32
+},
+{
+"booth": "Amazon Accelerator",
+"hour": 16,
+"visits": 33
+},
+{
+"booth": "Amazon Ads",
+"hour": 13,
+"visits": 1
+},
+{
+"booth": "Amazon Ads",
+"hour": 14,
+"visits": 68
+},
+{
+"booth": "Amazon Ads",
+"hour": 15,
+"visits": 57
+},
+{
+"booth": "Amazon Ads",
+"hour": 16,
+"visits": 35
+},
+{
+"booth": "Amazon Ads",
+"hour": 17,
+"visits": 1
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 8,
+"visits": 18
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 9,
+"visits": 98
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 10,
+"visits": 66
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 11,
+"visits": 77
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 12,
+"visits": 95
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 13,
+"visits": 115
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 14,
+"visits": 92
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 15,
+"visits": 53
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 16,
+"visits": 183
+},
+{
+"booth": "Amazon Bazaar",
+"hour": 17,
+"visits": 77
+},
+{
+"booth": "Amazon Business",
+"hour": 8,
+"visits": 7
+},
+{
+"booth": "Amazon Business",
+"hour": 9,
+"visits": 31
+},
+{
+"booth": "Amazon Business",
+"hour": 10,
+"visits": 43
+},
+{
+"booth": "Amazon Business",
+"hour": 11,
+"visits": 96
+},
+{
+"booth": "Amazon Business",
+"hour": 12,
+"visits": 115
+},
+{
+"booth": "Amazon Business",
+"hour": 13,
+"visits": 92
+},
+{
+"booth": "Amazon Business",
+"hour": 14,
+"visits": 18
+},
+{
+"booth": "Amazon Business",
+"hour": 15,
+"visits": 99
+},
+{
+"booth": "Amazon Business",
+"hour": 16,
+"visits": 40
+},
+{
+"booth": "Amazon Business",
+"hour": 17,
+"visits": 20
+},
+{
+"booth": "Amazon Business",
+"hour": 18,
+"visits": 4
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 8,
+"visits": 1
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 9,
+"visits": 20
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 10,
+"visits": 28
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 11,
+"visits": 62
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 12,
+"visits": 53
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 13,
+"visits": 34
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 14,
+"visits": 76
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 15,
+"visits": 32
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 16,
+"visits": 27
+},
+{
+"booth": "Automotive & Vehicles",
+"hour": 17,
+"visits": 6
+},
+{
+"booth": "Baral Logistics",
+"hour": 8,
+"visits": 2
+},
+{
+"booth": "Baral Logistics",
+"hour": 9,
+"visits": 19
+},
+{
+"booth": "Baral Logistics",
+"hour": 10,
+"visits": 48
+},
+{
+"booth": "Baral Logistics",
+"hour": 11,
+"visits": 65
+},
+{
+"booth": "Baral Logistics",
+"hour": 12,
+"visits": 58
+},
+{
+"booth": "Baral Logistics",
+"hour": 13,
+"visits": 60
+},
+{
+"booth": "Baral Logistics",
+"hour": 14,
+"visits": 43
+},
+{
+"booth": "Baral Logistics",
+"hour": 15,
+"visits": 39
+},
+{
+"booth": "Baral Logistics",
+"hour": 16,
+"visits": 23
+},
+{
+"booth": "Baral Logistics",
+"hour": 17,
+"visits": 1
+},
+{
+"booth": "Base",
+"hour": 9,
+"visits": 20
+},
+{
+"booth": "Base",
+"hour": 10,
+"visits": 32
+},
+{
+"booth": "Base",
+"hour": 11,
+"visits": 63
+},
+{
+"booth": "Base",
+"hour": 12,
+"visits": 64
+},
+{
+"booth": "Base",
+"hour": 13,
+"visits": 47
+},
+{
+"booth": "Base",
+"hour": 14,
+"visits": 47
+},
+{
+"booth": "Base",
+"hour": 15,
+"visits": 33
+},
+{
+"booth": "Base",
+"hour": 16,
+"visits": 17
+},
+{
+"booth": "Base",
+"hour": 17,
+"visits": 4
+},
+{
+"booth": "Base",
+"hour": 18,
+"visits": 3
+},
+{
+"booth": "FBA",
+"hour": 9,
+"visits": 31
+},
+{
+"booth": "FBA",
+"hour": 10,
+"visits": 30
+},
+{
+"booth": "FBA",
+"hour": 11,
+"visits": 44
+},
+{
+"booth": "FBA",
+"hour": 12,
+"visits": 83
+},
+{
+"booth": "FBA",
+"hour": 13,
+"visits": 93
+},
+{
+"booth": "FBA",
+"hour": 14,
+"visits": 51
+},
+{
+"booth": "FBA",
+"hour": 15,
+"visits": 35
+},
+{
+"booth": "FBA",
+"hour": 16,
+"visits": 33
+},
+{
+"booth": "FBA",
+"hour": 17,
+"visits": 9
+},
+{
+"booth": "FBA",
+"hour": 18,
+"visits": 1
+},
+{
+"booth": "IN Speed",
+"hour": 8,
+"visits": 2
+},
+{
+"booth": "IN Speed",
+"hour": 9,
+"visits": 43
+},
+{
+"booth": "IN Speed",
+"hour": 10,
+"visits": 51
+},
+{
+"booth": "IN Speed",
+"hour": 11,
+"visits": 130
+},
+{
+"booth": "IN Speed",
+"hour": 12,
+"visits": 111
+},
+{
+"booth": "IN Speed",
+"hour": 13,
+"visits": 146
+},
+{
+"booth": "IN Speed",
+"hour": 14,
+"visits": 146
+},
+{
+"booth": "IN Speed",
+"hour": 15,
+"visits": 57
+},
+{
+"booth": "IN Speed",
+"hour": 16,
+"visits": 27
+},
+{
+"booth": "IN Speed",
+"hour": 17,
+"visits": 23
+},
+{
+"booth": "IN Speed",
+"hour": 18,
+"visits": 42
+},
+{
+"booth": "IN Transparency",
+"hour": 8,
+"visits": 6
+},
+{
+"booth": "IN Transparency",
+"hour": 9,
+"visits": 52
+},
+{
+"booth": "IN Transparency",
+"hour": 10,
+"visits": 88
+},
+{
+"booth": "IN Transparency",
+"hour": 11,
+"visits": 112
+},
+{
+"booth": "IN Transparency",
+"hour": 12,
+"visits": 198
+},
+{
+"booth": "IN Transparency",
+"hour": 13,
+"visits": 88
+},
+{
+"booth": "IN Transparency",
+"hour": 14,
+"visits": 68
+},
+{
+"booth": "IN Transparency",
+"hour": 15,
+"visits": 41
+},
+{
+"booth": "IN Transparency",
+"hour": 16,
+"visits": 78
+},
+{
+"booth": "IN Transparency",
+"hour": 17,
+"visits": 3
+},
+{
+"booth": "Importer",
+"hour": 8,
+"visits": 15
+},
+{
+"booth": "Importer",
+"hour": 9,
+"visits": 54
+},
+{
+"booth": "Importer",
+"hour": 10,
+"visits": 105
+},
+{
+"booth": "Importer",
+"hour": 11,
+"visits": 135
+},
+{
+"booth": "Importer",
+"hour": 12,
+"visits": 126
+},
+{
+"booth": "Importer",
+"hour": 13,
+"visits": 155
+},
+{
+"booth": "Importer",
+"hour": 14,
+"visits": 202
+},
+{
+"booth": "Importer",
+"hour": 15,
+"visits": 118
+},
+{
+"booth": "Importer",
+"hour": 16,
+"visits": 49
+},
+{
+"booth": "Importer",
+"hour": 17,
+"visits": 88
+},
+{
+"booth": "Importer",
+"hour": 18,
+"visits": 15
+},
+{
+"booth": "Kwickmetrics",
+"hour": 8,
+"visits": 4
+},
+{
+"booth": "Kwickmetrics",
+"hour": 9,
+"visits": 2
+},
+{
+"booth": "Kwickmetrics",
+"hour": 10,
+"visits": 1
+},
+{
+"booth": "Kwickmetrics",
+"hour": 11,
+"visits": 3
+},
+{
+"booth": "Kwickmetrics",
+"hour": 12,
+"visits": 9
+},
+{
+"booth": "Kwickmetrics",
+"hour": 13,
+"visits": 21
+},
+{
+"booth": "Kwickmetrics",
+"hour": 14,
+"visits": 57
+},
+{
+"booth": "Kwickmetrics",
+"hour": 15,
+"visits": 255
+},
+{
+"booth": "Kwickmetrics",
+"hour": 16,
+"visits": 127
+},
+{
+"booth": "Kwickmetrics",
+"hour": 17,
+"visits": 5
+},
+{
+"booth": "Kwickmetrics",
+"hour": 18,
+"visits": 3
+},
+{
+"booth": "MCF",
+"hour": 8,
+"visits": 1
+},
+{
+"booth": "MCF",
+"hour": 9,
+"visits": 30
+},
+{
+"booth": "MCF",
+"hour": 10,
+"visits": 17
+},
+{
+"booth": "MCF",
+"hour": 11,
+"visits": 49
+},
+{
+"booth": "MCF",
+"hour": 12,
+"visits": 85
+},
+{
+"booth": "MCF",
+"hour": 13,
+"visits": 81
+},
+{
+"booth": "MCF",
+"hour": 14,
+"visits": 43
+},
+{
+"booth": "MCF",
+"hour": 15,
+"visits": 67
+},
+{
+"booth": "MCF",
+"hour": 16,
+"visits": 33
+},
+{
+"booth": "MCF",
+"hour": 17,
+"visits": 22
+},
+{
+"booth": "Niti Bodh",
+"hour": 9,
+"visits": 47
+},
+{
+"booth": "Niti Bodh",
+"hour": 10,
+"visits": 99
+},
+{
+"booth": "Niti Bodh",
+"hour": 11,
+"visits": 86
+},
+{
+"booth": "Niti Bodh",
+"hour": 12,
+"visits": 85
+},
+{
+"booth": "Niti Bodh",
+"hour": 13,
+"visits": 89
+},
+{
+"booth": "Niti Bodh",
+"hour": 14,
+"visits": 65
+},
+{
+"booth": "Niti Bodh",
+"hour": 15,
+"visits": 52
+},
+{
+"booth": "Niti Bodh",
+"hour": 16,
+"visits": 36
+},
+{
+"booth": "Niti Bodh",
+"hour": 17,
+"visits": 7
+},
+{
+"booth": "Niti Bodh",
+"hour": 18,
+"visits": 4
+},
+{
+"booth": "OMS Guru",
+"hour": 8,
+"visits": 18
+},
+{
+"booth": "OMS Guru",
+"hour": 9,
+"visits": 52
+},
+{
+"booth": "OMS Guru",
+"hour": 10,
+"visits": 23
+},
+{
+"booth": "OMS Guru",
+"hour": 11,
+"visits": 36
+},
+{
+"booth": "OMS Guru",
+"hour": 12,
+"visits": 34
+},
+{
+"booth": "OMS Guru",
+"hour": 13,
+"visits": 50
+},
+{
+"booth": "OMS Guru",
+"hour": 14,
+"visits": 85
+},
+{
+"booth": "OMS Guru",
+"hour": 15,
+"visits": 60
+},
+{
+"booth": "OMS Guru",
+"hour": 16,
+"visits": 31
+},
+{
+"booth": "OMS Guru",
+"hour": 17,
+"visits": 5
+},
+{
+"booth": "Physicswala",
+"hour": 9,
+"visits": 20
+},
+{
+"booth": "Physicswala",
+"hour": 10,
+"visits": 82
+},
+{
+"booth": "Physicswala",
+"hour": 11,
+"visits": 86
+},
+{
+"booth": "Physicswala",
+"hour": 12,
+"visits": 66
+},
+{
+"booth": "Physicswala",
+"hour": 13,
+"visits": 66
+},
+{
+"booth": "Physicswala",
+"hour": 14,
+"visits": 60
+},
+{
+"booth": "Physicswala",
+"hour": 15,
+"visits": 37
+},
+{
+"booth": "Physicswala",
+"hour": 16,
+"visits": 37
+},
+{
+"booth": "Physicswala",
+"hour": 17,
+"visits": 9
+},
+{
+"booth": "Physicswala",
+"hour": 18,
+"visits": 2
+},
+{
+"booth": "STEP India",
+"hour": 9,
+"visits": 25
+},
+{
+"booth": "STEP India",
+"hour": 10,
+"visits": 14
+},
+{
+"booth": "STEP India",
+"hour": 11,
+"visits": 18
+},
+{
+"booth": "STEP India",
+"hour": 12,
+"visits": 50
+},
+{
+"booth": "STEP India",
+"hour": 13,
+"visits": 61
+},
+{
+"booth": "STEP India",
+"hour": 14,
+"visits": 10
+},
+{
+"booth": "STEP India",
+"hour": 15,
+"visits": 57
+},
+{
+"booth": "STEP India",
+"hour": 16,
+"visits": 35
+},
+{
+"booth": "STEP India",
+"hour": 17,
+"visits": 7
+},
+{
+"booth": "Seller Flex",
+"hour": 8,
+"visits": 1
+},
+{
+"booth": "Seller Flex",
+"hour": 9,
+"visits": 12
+},
+{
+"booth": "Seller Flex",
+"hour": 10,
+"visits": 22
+},
+{
+"booth": "Seller Flex",
+"hour": 11,
+"visits": 25
+},
+{
+"booth": "Seller Flex",
+"hour": 12,
+"visits": 26
+},
+{
+"booth": "Seller Flex",
+"hour": 13,
+"visits": 37
+},
+{
+"booth": "Seller Flex",
+"hour": 14,
+"visits": 39
+},
+{
+"booth": "Seller Flex",
+"hour": 15,
+"visits": 32
+},
+{
+"booth": "Seller Flex",
+"hour": 16,
+"visits": 25
+},
+{
+"booth": "Seller Flex",
+"hour": 17,
+"visits": 8
+},
+{
+"booth": "Seller Flex",
+"hour": 18,
+"visits": 2
+},
+{
+"booth": "Shipping & Freight",
+"hour": 8,
+"visits": 4
+},
+{
+"booth": "Shipping & Freight",
+"hour": 9,
+"visits": 40
+},
+{
+"booth": "Shipping & Freight",
+"hour": 10,
+"visits": 29
+},
+{
+"booth": "Shipping & Freight",
+"hour": 11,
+"visits": 78
+},
+{
+"booth": "Shipping & Freight",
+"hour": 12,
+"visits": 107
+},
+{
+"booth": "Shipping & Freight",
+"hour": 13,
+"visits": 59
+},
+{
+"booth": "Shipping & Freight",
+"hour": 14,
+"visits": 42
+},
+{
+"booth": "Shipping & Freight",
+"hour": 15,
+"visits": 44
+},
+{
+"booth": "Shipping & Freight",
+"hour": 16,
+"visits": 18
+},
+{
+"booth": "Shipping & Freight",
+"hour": 17,
+"visits": 2
+},
+{
+"booth": "Simplified GST Registration",
+"hour": 13,
+"visits": 1
+},
+{
+"booth": "Simplified GST Registration",
+"hour": 16,
+"visits": 37
+},
+{
+"booth": "Simplified GST Registration",
+"hour": 17,
+"visits": 10
+},
+{
+"booth": "Subscribe & Save",
+"hour": 9,
+"visits": 18
+},
+{
+"booth": "Subscribe & Save",
+"hour": 10,
+"visits": 57
+},
+{
+"booth": "Subscribe & Save",
+"hour": 11,
+"visits": 144
+},
+{
+"booth": "Subscribe & Save",
+"hour": 12,
+"visits": 120
+},
+{
+"booth": "Subscribe & Save",
+"hour": 13,
+"visits": 55
+},
+{
+"booth": "Subscribe & Save",
+"hour": 14,
+"visits": 95
+},
+{
+"booth": "Subscribe & Save",
+"hour": 15,
+"visits": 57
+},
+{
+"booth": "Subscribe & Save",
+"hour": 16,
+"visits": 58
+},
+{
+"booth": "Subscribe & Save",
+"hour": 17,
+"visits": 3
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 8,
+"visits": 1
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 9,
+"visits": 76
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 10,
+"visits": 63
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 11,
+"visits": 96
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 12,
+"visits": 87
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 13,
+"visits": 90
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 14,
+"visits": 83
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 15,
+"visits": 71
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 16,
+"visits": 16
+},
+{
+"booth": "Vine (ATUI)",
+"hour": 17,
+"visits": 2
+},
+{
+"booth": "Wee Bee",
+"hour": 8,
+"visits": 8
+},
+{
+"booth": "Wee Bee",
+"hour": 9,
+"visits": 39
+},
+{
+"booth": "Wee Bee",
+"hour": 10,
+"visits": 20
+},
+{
+"booth": "Wee Bee",
+"hour": 11,
+"visits": 52
+},
+{
+"booth": "Wee Bee",
+"hour": 13,
+"visits": 7
+},
+{
+"booth": "Wee Bee",
+"hour": 14,
+"visits": 62
+},
+{
+"booth": "Wee Bee",
+"hour": 15,
+"visits": 33
+},
+{
+"booth": "Wee Bee",
+"hour": 16,
+"visits": 22
+},
+{
+"booth": "Wee Bee",
+"hour": 17,
+"visits": 6
+},
+{
+"booth": "Wee Bee",
+"hour": 18,
+"visits": 2
+},
+{
+"booth": "Zikhara AI",
+"hour": 9,
+"visits": 49
+},
+{
+"booth": "Zikhara AI",
+"hour": 10,
+"visits": 68
+},
+{
+"booth": "Zikhara AI",
+"hour": 11,
+"visits": 77
+},
+{
+"booth": "Zikhara AI",
+"hour": 12,
+"visits": 71
+},
+{
+"booth": "Zikhara AI",
+"hour": 13,
+"visits": 69
+},
+{
+"booth": "Zikhara AI",
+"hour": 14,
+"visits": 78
+},
+{
+"booth": "Zikhara AI",
+"hour": 15,
+"visits": 49
+},
+{
+"booth": "Zikhara AI",
+"hour": 16,
+"visits": 30
+},
+{
+"booth": "Zikhara AI",
+"hour": 17,
+"visits": 5
+}
+]
+}

@@ -1,0 +1,24 @@
+{
+"rows": [
+{
+"stage": "Registered",
+"people": 3943
+},
+{
+"stage": "Bought a ticket",
+"people": 3636
+},
+{
+"stage": "Played the venue game",
+"people": 3191
+},
+{
+"stage": "Badge printed at check-in",
+"people": 2853
+},
+{
+"stage": "Collected certificate",
+"people": 1661
+}
+]
+}

@@ -1,0 +1,64 @@
+{
+"rows": [
+{
+"rank": 1,
+"name": "Sawan Kumar",
+"organisation": "KOSAJA",
+"points": 1159
+},
+{
+"rank": 2,
+"name": "Puneet",
+"organisation": "Furguddi",
+"points": 1145
+},
+{
+"rank": 3,
+"name": "Vibhor Kataria",
+"organisation": "Kataria & Puri Enterprises",
+"points": 1141
+},
+{
+"rank": 4,
+"name": "Manoj Kumar",
+"organisation": "SHRI SHYAM ENTERPRISES",
+"points": 1137
+},
+{
+"rank": 5,
+"name": "Dr. Sonal Kakkar",
+"organisation": "Random Solutions",
+"points": 1089
+},
+{
+"rank": 6,
+"name": "Saharsh Gupta",
+"organisation": "INDIMAK VENTURES PVT LTD",
+"points": 1079
+},
+{
+"rank": 7,
+"name": "Arsh Kukadiya",
+"organisation": "Nexole",
+"points": 1079
+},
+{
+"rank": 8,
+"name": "Yash Gupta",
+"organisation": "OCEAN STORE",
+"points": 1067
+},
+{
+"rank": 9,
+"name": "Rajkumar Goyal",
+"organisation": "COSMIC CRAFTO",
+"points": 1054
+},
+{
+"rank": 10,
+"name": "Vijay Singla",
+"organisation": "Reyvia skin",
+"points": 1053
+}
+]
+}

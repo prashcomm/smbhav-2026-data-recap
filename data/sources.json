@@ -1,0 +1,74 @@
+{
+"rows": [
+{
+"file": "Smbhav_2026_Registrations_Payments_Leaderboard.xlsx",
+"sheet": "Total Registrations",
+"rows": 3943,
+"feeds": "Registrations, registrations per day, audience segments",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "Smbhav_2026_Registrations_Payments_Leaderboard.xlsx",
+"sheet": "Successful Payments",
+"rows": 3636,
+"feeds": "Tickets bought, ticket mix (coupon use)",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "Smbhav_2026_Registrations_Payments_Leaderboard.xlsx",
+"sheet": "Complimentary",
+"rows": 311,
+"feeds": "Complimentary invites, confirmed tickets",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "Smbhav_2026_Registrations_Payments_Leaderboard.xlsx",
+"sheet": "Leaderboard (till 5 PM 10 Dec)",
+"rows": 3191,
+"feeds": "Venue game players, points bands, top 10",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "Smbhav_2026_Attendee_Data.xlsx",
+"sheet": "Non-Amazon Attendees",
+"rows": 2645,
+"feeds": "Check-ins (badge printed), certificates, feedback ratings",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "Smbhav_2026_Attendee_Data.xlsx",
+"sheet": "Amazon Employees",
+"rows": 208,
+"feeds": "Check-ins (Amazon staff)",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "Smbhav_2026_Attendee_Data.xlsx",
+"sheet": "Partner Booth Visits",
+"rows": 11645,
+"feeds": "Booth visits, booth heatmap, stops per attendee",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "data-booth.csv",
+"sheet": "(single table)",
+"rows": 14437,
+"feeds": "Activity zone visits, zone heatmap, keynote audience, app profiles",
+"check": "Re-counted independently: matches"
+},
+{
+"file": "Amazon_Smbhav_2026_-_Activity_Engagement_Report.xlsx",
+"sheet": "Raw Data",
+"rows": 8455,
+"feeds": "WhatsApp messages, read rates per touchpoint",
+"check": "Re-counted independently: matches; also equals the report’s own Summary sheet"
+},
+{
+"file": "data-1797229931027.csv",
+"sheet": "(single table)",
+"rows": 533,
+"feeds": "Partner benefits claimed",
+"check": "Re-counted independently: matches"
+}
+]
+}

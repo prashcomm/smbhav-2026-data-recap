@@ -1,0 +1,694 @@
+{
+"rows": [
+{
+"zone": "AI Verse",
+"hour": 9,
+"visitors": 9
+},
+{
+"zone": "AI Verse",
+"hour": 10,
+"visitors": 74
+},
+{
+"zone": "AI Verse",
+"hour": 11,
+"visitors": 23
+},
+{
+"zone": "AI Verse",
+"hour": 12,
+"visitors": 34
+},
+{
+"zone": "AI Verse",
+"hour": 13,
+"visitors": 49
+},
+{
+"zone": "AI Verse",
+"hour": 14,
+"visitors": 20
+},
+{
+"zone": "AI Verse",
+"hour": 15,
+"visitors": 17
+},
+{
+"zone": "AI Verse",
+"hour": 16,
+"visitors": 15
+},
+{
+"zone": "AI Verse",
+"hour": 17,
+"visitors": 1
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 10,
+"visitors": 46
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 11,
+"visitors": 28
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 12,
+"visitors": 32
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 13,
+"visitors": 42
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 14,
+"visitors": 37
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 15,
+"visitors": 38
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 16,
+"visitors": 16
+},
+{
+"zone": "AI for Tomorrow",
+"hour": 17,
+"visitors": 5
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 10,
+"visitors": 20
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 11,
+"visitors": 21
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 12,
+"visitors": 16
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 13,
+"visitors": 26
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 14,
+"visitors": 22
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 15,
+"visitors": 31
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 16,
+"visitors": 22
+},
+{
+"zone": "AWS - Amazon Web Services",
+"hour": 17,
+"visitors": 2
+},
+{
+"zone": "Amazon Community Impact",
+"hour": 10,
+"visitors": 34
+},
+{
+"zone": "Amazon Community Impact",
+"hour": 11,
+"visitors": 38
+},
+{
+"zone": "Amazon Community Impact",
+"hour": 12,
+"visitors": 15
+},
+{
+"zone": "Amazon Community Impact",
+"hour": 13,
+"visitors": 10
+},
+{
+"zone": "Amazon Community Impact",
+"hour": 14,
+"visitors": 11
+},
+{
+"zone": "Amazon Community Impact",
+"hour": 15,
+"visitors": 4
+},
+{
+"zone": "Amazon Community Impact",
+"hour": 17,
+"visitors": 1
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 8,
+"visitors": 25
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 9,
+"visitors": 86
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 10,
+"visitors": 29
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 11,
+"visitors": 95
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 12,
+"visitors": 97
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 13,
+"visitors": 92
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 14,
+"visitors": 104
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 15,
+"visitors": 90
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 16,
+"visitors": 96
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 17,
+"visitors": 106
+},
+{
+"zone": "Amazon Global Selling",
+"hour": 18,
+"visitors": 65
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 8,
+"visitors": 1
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 9,
+"visitors": 6
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 10,
+"visitors": 4
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 11,
+"visitors": 40
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 12,
+"visitors": 20
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 13,
+"visitors": 37
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 14,
+"visitors": 18
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 15,
+"visitors": 40
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 16,
+"visitors": 36
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 17,
+"visitors": 1
+},
+{
+"zone": "Amazon Seller Game Show",
+"hour": 18,
+"visitors": 6
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 8,
+"visitors": 33
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 9,
+"visitors": 139
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 10,
+"visitors": 169
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 11,
+"visitors": 228
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 12,
+"visitors": 184
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 13,
+"visitors": 149
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 14,
+"visitors": 73
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 15,
+"visitors": 69
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 16,
+"visitors": 48
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 17,
+"visitors": 19
+},
+{
+"zone": "Build Your AI Agent",
+"hour": 18,
+"visitors": 14
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 9,
+"visitors": 17
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 10,
+"visitors": 38
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 11,
+"visitors": 57
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 12,
+"visitors": 33
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 13,
+"visitors": 80
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 14,
+"visitors": 52
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 15,
+"visitors": 11
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 16,
+"visitors": 34
+},
+{
+"zone": "Farm to Fork | Amazon Now",
+"hour": 17,
+"visitors": 2
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 8,
+"visitors": 1
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 9,
+"visitors": 3
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 10,
+"visitors": 11
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 11,
+"visitors": 24
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 12,
+"visitors": 28
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 13,
+"visitors": 25
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 14,
+"visitors": 9
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 15,
+"visitors": 13
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 16,
+"visitors": 25
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 17,
+"visitors": 9
+},
+{
+"zone": "Great Indian Festival Quest",
+"hour": 18,
+"visitors": 2
+},
+{
+"zone": "Master Class 2",
+"hour": 16,
+"visitors": 26
+},
+{
+"zone": "Master Class 2",
+"hour": 17,
+"visitors": 6
+},
+{
+"zone": "Prime Video",
+"hour": 8,
+"visitors": 1
+},
+{
+"zone": "Prime Video",
+"hour": 9,
+"visitors": 10
+},
+{
+"zone": "Prime Video",
+"hour": 10,
+"visitors": 2
+},
+{
+"zone": "Prime Video",
+"hour": 12,
+"visitors": 11
+},
+{
+"zone": "Prime Video",
+"hour": 13,
+"visitors": 90
+},
+{
+"zone": "Prime Video",
+"hour": 14,
+"visitors": 76
+},
+{
+"zone": "Prime Video",
+"hour": 15,
+"visitors": 72
+},
+{
+"zone": "Prime Video",
+"hour": 16,
+"visitors": 28
+},
+{
+"zone": "Prime Video",
+"hour": 17,
+"visitors": 16
+},
+{
+"zone": "Prime Video",
+"hour": 18,
+"visitors": 8
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 8,
+"visitors": 88
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 9,
+"visitors": 181
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 10,
+"visitors": 60
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 11,
+"visitors": 191
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 12,
+"visitors": 145
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 13,
+"visitors": 78
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 14,
+"visitors": 154
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 15,
+"visitors": 89
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 16,
+"visitors": 115
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 17,
+"visitors": 51
+},
+{
+"zone": "Seller Milestones (Slingshot)",
+"hour": 18,
+"visitors": 25
+},
+{
+"zone": "Smart Commerce",
+"hour": 9,
+"visitors": 2
+},
+{
+"zone": "Smart Commerce",
+"hour": 10,
+"visitors": 26
+},
+{
+"zone": "Smart Commerce",
+"hour": 11,
+"visitors": 100
+},
+{
+"zone": "Smart Commerce",
+"hour": 12,
+"visitors": 65
+},
+{
+"zone": "Smart Commerce",
+"hour": 13,
+"visitors": 76
+},
+{
+"zone": "Smart Commerce",
+"hour": 14,
+"visitors": 42
+},
+{
+"zone": "Smart Commerce",
+"hour": 15,
+"visitors": 30
+},
+{
+"zone": "Smart Commerce",
+"hour": 16,
+"visitors": 26
+},
+{
+"zone": "Smart Commerce",
+"hour": 17,
+"visitors": 3
+},
+{
+"zone": "Sustainability",
+"hour": 8,
+"visitors": 10
+},
+{
+"zone": "Sustainability",
+"hour": 9,
+"visitors": 27
+},
+{
+"zone": "Sustainability",
+"hour": 10,
+"visitors": 24
+},
+{
+"zone": "Sustainability",
+"hour": 11,
+"visitors": 50
+},
+{
+"zone": "Sustainability",
+"hour": 12,
+"visitors": 72
+},
+{
+"zone": "Sustainability",
+"hour": 13,
+"visitors": 97
+},
+{
+"zone": "Sustainability",
+"hour": 14,
+"visitors": 47
+},
+{
+"zone": "Sustainability",
+"hour": 15,
+"visitors": 37
+},
+{
+"zone": "Sustainability",
+"hour": 16,
+"visitors": 37
+},
+{
+"zone": "Sustainability",
+"hour": 17,
+"visitors": 7
+},
+{
+"zone": "Sustainability",
+"hour": 18,
+"visitors": 10
+},
+{
+"zone": "The Stage is Yours",
+"hour": 8,
+"visitors": 41
+},
+{
+"zone": "The Stage is Yours",
+"hour": 9,
+"visitors": 58
+},
+{
+"zone": "The Stage is Yours",
+"hour": 11,
+"visitors": 117
+},
+{
+"zone": "The Stage is Yours",
+"hour": 12,
+"visitors": 117
+},
+{
+"zone": "The Stage is Yours",
+"hour": 13,
+"visitors": 90
+},
+{
+"zone": "The Stage is Yours",
+"hour": 14,
+"visitors": 127
+},
+{
+"zone": "The Stage is Yours",
+"hour": 15,
+"visitors": 109
+},
+{
+"zone": "The Stage is Yours",
+"hour": 16,
+"visitors": 72
+},
+{
+"zone": "The Stage is Yours",
+"hour": 17,
+"visitors": 36
+},
+{
+"zone": "The Stage is Yours",
+"hour": 18,
+"visitors": 25
+}
+]
+}

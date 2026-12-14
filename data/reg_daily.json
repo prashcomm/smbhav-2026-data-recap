@@ -1,0 +1,329 @@
+{
+"rows": [
+{
+"date": "2026-10-07",
+"registrations": 1,
+"cumulative": 1
+},
+{
+"date": "2026-10-08",
+"registrations": 5,
+"cumulative": 6
+},
+{
+"date": "2026-10-09",
+"registrations": 1,
+"cumulative": 7
+},
+{
+"date": "2026-10-10",
+"registrations": 1,
+"cumulative": 8
+},
+{
+"date": "2026-10-11",
+"registrations": 2,
+"cumulative": 10
+},
+{
+"date": "2026-10-12",
+"registrations": 4,
+"cumulative": 14
+},
+{
+"date": "2026-10-13",
+"registrations": 1,
+"cumulative": 15
+},
+{
+"date": "2026-10-14",
+"registrations": 3,
+"cumulative": 18
+},
+{
+"date": "2026-10-15",
+"registrations": 2,
+"cumulative": 20
+},
+{
+"date": "2026-10-16",
+"registrations": 3,
+"cumulative": 23
+},
+{
+"date": "2026-10-17",
+"registrations": 3,
+"cumulative": 26
+},
+{
+"date": "2026-10-18",
+"registrations": 8,
+"cumulative": 34
+},
+{
+"date": "2026-10-19",
+"registrations": 5,
+"cumulative": 39
+},
+{
+"date": "2026-10-20",
+"registrations": 3,
+"cumulative": 42
+},
+{
+"date": "2026-10-21",
+"registrations": 11,
+"cumulative": 53
+},
+{
+"date": "2026-10-22",
+"registrations": 10,
+"cumulative": 63
+},
+{
+"date": "2026-10-23",
+"registrations": 16,
+"cumulative": 79
+},
+{
+"date": "2026-10-24",
+"registrations": 92,
+"cumulative": 171
+},
+{
+"date": "2026-10-25",
+"registrations": 46,
+"cumulative": 217
+},
+{
+"date": "2026-10-26",
+"registrations": 35,
+"cumulative": 252
+},
+{
+"date": "2026-10-27",
+"registrations": 142,
+"cumulative": 394
+},
+{
+"date": "2026-10-28",
+"registrations": 65,
+"cumulative": 459
+},
+{
+"date": "2026-10-29",
+"registrations": 40,
+"cumulative": 499
+},
+{
+"date": "2026-10-30",
+"registrations": 60,
+"cumulative": 559
+},
+{
+"date": "2026-10-31",
+"registrations": 32,
+"cumulative": 591
+},
+{
+"date": "2026-11-01",
+"registrations": 14,
+"cumulative": 605
+},
+{
+"date": "2026-11-02",
+"registrations": 40,
+"cumulative": 645
+},
+{
+"date": "2026-11-03",
+"registrations": 61,
+"cumulative": 706
+},
+{
+"date": "2026-11-04",
+"registrations": 99,
+"cumulative": 805
+},
+{
+"date": "2026-11-05",
+"registrations": 127,
+"cumulative": 932
+},
+{
+"date": "2026-11-06",
+"registrations": 105,
+"cumulative": 1037
+},
+{
+"date": "2026-11-07",
+"registrations": 71,
+"cumulative": 1108
+},
+{
+"date": "2026-11-08",
+"registrations": 63,
+"cumulative": 1171
+},
+{
+"date": "2026-11-09",
+"registrations": 65,
+"cumulative": 1236
+},
+{
+"date": "2026-11-10",
+"registrations": 141,
+"cumulative": 1377
+},
+{
+"date": "2026-11-11",
+"registrations": 28,
+"cumulative": 1405
+},
+{
+"date": "2026-11-12",
+"registrations": 28,
+"cumulative": 1433
+},
+{
+"date": "2026-11-13",
+"registrations": 26,
+"cumulative": 1459
+},
+{
+"date": "2026-11-14",
+"registrations": 38,
+"cumulative": 1497
+},
+{
+"date": "2026-11-15",
+"registrations": 22,
+"cumulative": 1519
+},
+{
+"date": "2026-11-16",
+"registrations": 61,
+"cumulative": 1580
+},
+{
+"date": "2026-11-17",
+"registrations": 65,
+"cumulative": 1645
+},
+{
+"date": "2026-11-18",
+"registrations": 86,
+"cumulative": 1731
+},
+{
+"date": "2026-11-19",
+"registrations": 102,
+"cumulative": 1833
+},
+{
+"date": "2026-11-20",
+"registrations": 63,
+"cumulative": 1896
+},
+{
+"date": "2026-11-21",
+"registrations": 33,
+"cumulative": 1929
+},
+{
+"date": "2026-11-22",
+"registrations": 38,
+"cumulative": 1967
+},
+{
+"date": "2026-11-23",
+"registrations": 249,
+"cumulative": 2216
+},
+{
+"date": "2026-11-24",
+"registrations": 186,
+"cumulative": 2402
+},
+{
+"date": "2026-11-25",
+"registrations": 200,
+"cumulative": 2602
+},
+{
+"date": "2026-11-26",
+"registrations": 148,
+"cumulative": 2750
+},
+{
+"date": "2026-11-27",
+"registrations": 143,
+"cumulative": 2893
+},
+{
+"date": "2026-11-28",
+"registrations": 58,
+"cumulative": 2951
+},
+{
+"date": "2026-11-29",
+"registrations": 26,
+"cumulative": 2977
+},
+{
+"date": "2026-11-30",
+"registrations": 132,
+"cumulative": 3109
+},
+{
+"date": "2026-12-01",
+"registrations": 159,
+"cumulative": 3268
+},
+{
+"date": "2026-12-02",
+"registrations": 141,
+"cumulative": 3409
+},
+{
+"date": "2026-12-03",
+"registrations": 102,
+"cumulative": 3511
+},
+{
+"date": "2026-12-04",
+"registrations": 121,
+"cumulative": 3632
+},
+{
+"date": "2026-12-05",
+"registrations": 4,
+"cumulative": 3636
+},
+{
+"date": "2026-12-06",
+"registrations": 99,
+"cumulative": 3735
+},
+{
+"date": "2026-12-07",
+"registrations": 85,
+"cumulative": 3820
+},
+{
+"date": "2026-12-08",
+"registrations": 58,
+"cumulative": 3878
+},
+{
+"date": "2026-12-09",
+"registrations": 63,
+"cumulative": 3941
+},
+{
+"date": "2026-12-10",
+"registrations": 2,
+"cumulative": 3943
+}
+]
+}

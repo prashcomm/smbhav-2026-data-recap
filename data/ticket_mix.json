@@ -1,0 +1,24 @@
+{
+"rows": [
+{
+"ticket": "Paid full price",
+"people": 2031
+},
+{
+"ticket": "Paid with 50% coupon",
+"people": 661
+},
+{
+"ticket": "Paid with 20% coupon",
+"people": 10
+},
+{
+"ticket": "100% coupon",
+"people": 934
+},
+{
+"ticket": "Complimentary invite",
+"people": 311
+}
+]
+}

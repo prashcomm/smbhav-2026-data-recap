@@ -1,0 +1,46 @@
+{
+"rows": [
+{
+"segment": "Amazon sellers",
+"registered": 2622,
+"checked_in": 2218,
+"played": 2311,
+"show_pct": 84.6
+},
+{
+"segment": "Amazon employees",
+"registered": 748,
+"checked_in": 208,
+"played": 429,
+"show_pct": 27.8
+},
+{
+"segment": "Others",
+"registered": 268,
+"checked_in": 186,
+"played": 190,
+"show_pct": 69.4
+},
+{
+"segment": "Entrepreneurs",
+"registered": 210,
+"checked_in": 179,
+"played": 182,
+"show_pct": 85.2
+},
+{
+"segment": "Smbhav partners",
+"registered": 76,
+"checked_in": 47,
+"played": 63,
+"show_pct": 61.8
+},
+{
+"segment": "Students",
+"registered": 19,
+"checked_in": 15,
+"played": 16,
+"show_pct": 78.9
+}
+]
+}

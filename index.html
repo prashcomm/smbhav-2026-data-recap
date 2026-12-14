@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon Smbhav 2026 · Event recap</title>
+<meta name="description" content="Post-event recap of Amazon Smbhav 2026: registrations, check-ins, booth and zone visits, engagement and feedback.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+:root{--color-fg:#0F1111;--color-fg-muted:#565959;--color-panel:#FFFFFF;--color-border-line:#D5D9D9;--color-bg:#F3F4F4;
+  --cds-text-secondary:#565959;--cds-chart-axis:#8D9096;--cds-chart-grid:#E7E9EC;--cds-dur-slow:.6s;--cds-ease-out:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--color-bg);color:var(--color-fg)}
+.page{max-width:1280px;margin:0 auto;padding:clamp(12px,3vw,32px)}
+.dash-skeleton{position:relative;color:transparent!important;background:linear-gradient(90deg,#ECEEEE 25%,#F6F7F7 50%,#ECEEEE 75%);background-size:200% 100%;border-radius:6px;animation:sk 1.2s linear infinite}
+@keyframes sk{to{background-position:-200% 0}}
+@media (prefers-reduced-motion: reduce){.dash-skeleton{animation:none}html{scroll-behavior:auto}}
+.site-foot{margin:28px 0 8px;font-size:11.5px;color:var(--color-fg-muted);text-align:center}
+</style>
+<script src="vendor/d3.min.js"></script>
+<script src="dash-shim.js"></script>
+</head>
+<body>
+<main class="page">
+<style>
+.sm{--az-ink:#232F3E;--az-night:#131921;--az-orange:#FF9900;--az-orange-d:#E47911;--az-yellow:#FEBD69;--az-teal:#007185;--az-blue:#146EB4;--az-green:#067D62;--az-red:#CC0C39;
+  --sm-font:'Inter Smbhav',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',sans-serif;font-family:var(--sm-font);color:var(--color-fg);
+  font-feature-settings:'cv11','ss01';-webkit-font-smoothing:antialiased;letter-spacing:-.005em}
+@font-face{font-family:'Inter Smbhav';src:url('fonts/inter-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+.sm h1,.sm h2,.sm h3,.sm .rc-title,.sm .sm-kpi-v,.sm .rc-num{letter-spacing:-.025em}
+.sm-hero{position:relative;overflow:hidden;border-radius:12px;padding:clamp(20px,4vw,40px);background:linear-gradient(135deg,var(--az-ink) 0%,var(--az-night) 100%);color:#fff;display:flex;flex-direction:column;gap:12px}
+.sm-hero::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,153,0,.35),rgba(255,153,0,0) 70%);pointer-events:none}
+.sm-eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--az-yellow);font-weight:700}
+.sm-title{font-family:var(--sm-font);font-weight:800;font-size:clamp(28px,4.6vw,46px);line-height:1.05;margin:0;letter-spacing:-.01em}
+.sm-title em{font-style:normal;color:var(--az-orange)}
+.sm-bar{width:72px;height:5px;border-radius:3px;background:var(--az-orange)}
+.sm-lede{font-size:clamp(15px,1.8vw,18px);line-height:1.5;max-width:64ch;margin:0;color:#E3E6E6}
+.sm-lede b{color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
+.sm-nav{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:2px;margin:14px 0 22px;padding:6px;background:var(--az-ink);border-radius:8px}
+.sm-nav a{font-size:13px;font-weight:700;text-decoration:none;color:#fff;border:1px solid transparent;border-radius:4px;padding:6px 12px}
+.sm-nav a:hover{border-color:#fff}
+.sm-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:14px;margin-bottom:18px}
+.sm-kpi{background:var(--color-panel);border:1px solid var(--color-border-line);border-top:4px solid var(--sm-k,var(--az-orange));border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.sm-kpi-l{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--color-fg-muted)}
+.sm-kpi-v{font-weight:800;font-size:clamp(26px,3vw,34px);line-height:1.1;font-variant-numeric:tabular-nums;min-height:1.1em;letter-spacing:-.01em}
+.sm-kpi-s{font-size:12.5px;color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.sm-kpi-s span{color:var(--color-fg);font-weight:700}
+.sm-wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:0 0 8px}
+.sm-win{display:flex;gap:14px;align-items:center;border-radius:8px;padding:14px 16px;background:color-mix(in srgb,var(--az-orange) 12%,var(--color-panel));border:1px solid color-mix(in srgb,var(--az-orange) 40%,transparent)}
+.sm-win-n{font-weight:800;font-size:26px;line-height:1;color:var(--az-orange-d);font-variant-numeric:tabular-nums;min-width:3.2em}
+.sm-win-t{font-size:13px;line-height:1.35}
+.sm-win-t b{font-weight:700}
+.sm-sec{margin:34px 0 18px;scroll-margin-top:64px}
+.sm-sec h2{font-family:var(--sm-font);font-weight:800;font-size:clamp(20px,2.4vw,26px);margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.sm-sec h2::before{content:"";width:6px;height:24px;border-radius:2px;background:var(--az-orange)}
+.sm-sec>p{margin:0 0 14px;color:var(--color-fg-muted);max-width:72ch;font-size:14px}
+.sm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:14px}
+.sm-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:8px;padding:18px;min-width:0}
+.sm-card.sm-wide{grid-column:1/-1}
+.sm-card h3{font-size:16px;font-weight:700;margin:0 0 2px}
+.sm-card .sm-note{font-size:12.5px;color:var(--color-fg-muted);margin:0 0 14px}
+.sm-chart{position:relative;min-height:180px}
+.sm-chart.sm-tall{min-height:420px}
+.sm-chart svg{display:block;overflow:visible}
+.sm-axis,.sm-chart svg text{font-size:11px;fill:var(--cds-text-secondary);font-family:var(--sm-font)}
+.sm-chart .domain{stroke:var(--cds-chart-axis)}
+.sm-chart .tick line{stroke:var(--cds-chart-grid)}
+.sm-empty{padding:40px 0;text-align:center;color:var(--color-fg-muted);font-size:12px}
+.sm-tip{position:absolute;pointer-events:none;z-index:5;background:var(--az-ink);color:#fff;border-radius:6px;padding:7px 11px;font-size:12px;line-height:1.45;white-space:nowrap;display:none;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.sm-tip b{font-weight:700;color:var(--az-yellow)}
+.sm-tip span{display:block;color:#E3E6E6}
+.sm-hbar{display:flex;flex-direction:column;gap:7px}
+.sm-hrow{display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;align-items:center;gap:10px;font-size:13px;cursor:default}
+.sm-hrow:hover .sm-hl{font-weight:700}
+.sm-hl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sm-ht{height:16px;border-radius:3px;background:color-mix(in srgb,var(--color-border-line) 50%,transparent);overflow:hidden}
+.sm-hf{height:100%;border-radius:3px}
+.sm-hv{font-variant-numeric:tabular-nums;color:var(--color-fg);font-weight:700;font-size:12px;min-width:3.5em;text-align:right}
+.sm-seg{display:flex;flex-direction:column;gap:12px}
+.sm-segrow{display:grid;grid-template-columns:minmax(100px,30%) 1fr;gap:10px;align-items:center;font-size:13px}
+.sm-segbars{display:flex;flex-direction:column;gap:3px}
+.sm-segbars .sm-ht{height:10px}
+.sm-segtxt{font-size:12px;color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.sm-stack{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px;margin:6px 0 12px}
+.sm-stack div{min-width:2px}
+.sm-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--color-fg-muted)}
+.sm-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.sm-tw{overflow-x:auto}
+.sm-table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.sm-table th{text-align:left;font-weight:700;font-size:12px;color:var(--color-fg-muted);padding:7px 8px;border-bottom:2px solid var(--az-orange)}
+.sm-table td{padding:7px 8px;border-bottom:1px solid var(--color-border-line)}
+.sm-table tbody tr:hover td{background:color-mix(in srgb,var(--az-orange) 8%,transparent)}
+.sm-table td.n,.sm-table th.n{text-align:right}
+.sm-rank{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:12px;font-weight:700;background:color-mix(in srgb,var(--color-border-line) 60%,transparent)}
+.sm-rank.g1{background:#FFD814;color:#131921}.sm-rank.g2{background:#D5D9D9;color:#131921}.sm-rank.g3{background:#E9A55B;color:#131921}
+.sm-mini{display:inline-block;height:8px;border-radius:4px;vertical-align:middle;margin-right:8px}
+.sm-pill{display:inline-block;padding:1px 8px;border-radius:10px;font-size:11.5px;font-weight:700}
+.sm-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
+.sm-two h4{font-size:12px;font-weight:700;color:var(--color-fg-muted);margin:0 0 8px;text-transform:uppercase;letter-spacing:.06em}
+.sm-foot{margin-top:30px;font-size:12px;color:var(--color-fg-muted)}
+.sm-foot ul{padding-left:18px;margin:8px 0}
+.sm-src{display:flex;align-items:center;gap:6px;font-size:11.5px;color:var(--color-fg-muted);margin:2px 0 8px}
+.sm-src::before{content:'';flex:none;width:8px;height:8px;border-radius:2px;background:var(--az-teal)}
+.sm-src b{font-weight:700;color:var(--color-fg)}
+.sm-kpi-src{margin-top:auto;padding-top:8px;border-top:1px dashed var(--color-border-line);font-size:11px;color:var(--color-fg-muted)}
+.sm-win-src{display:block;margin-top:4px;font-size:11px;color:var(--color-fg-muted)}
+.sm-intro{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:13px;color:var(--color-fg-muted);margin:0 0 16px}
+.sm-intro a{color:var(--az-teal);font-weight:700}
+.sm-legend-files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin:0 0 16px}
+.sm-file{border:1px solid var(--color-border-line);border-left:4px solid var(--az-teal);border-radius:6px;padding:10px 12px;font-size:12.5px;background:var(--color-panel)}
+.sm-file b{display:block;font-size:13px}
+.sm-file code{font-size:11px;color:var(--color-fg-muted);word-break:break-all}
+.sm-gaps{margin:0;padding-left:18px;font-size:13.5px;line-height:1.6}
+.sm-gaps b{font-variant-numeric:tabular-nums}
+.sm-ok{color:var(--az-green);font-weight:700}
+@media print{.sm-nav{position:static}.sm-sec{break-before:auto}}
+@media (prefers-reduced-motion: no-preference){.sm-hf,.sm-stack div{transition:width var(--cds-dur-slow) var(--cds-ease-out)}}
+</style>
+
+<div class="sm">
+  <link rel="stylesheet" href="reel.css">
+  <header class="rc" id="top" aria-label="Event recap">
+    <div class="rc-bg" aria-hidden="true"><i></i><i></i></div>
+    <div class="rc-stage">
+      <section class="rc-scene rc-open on" id="rc-open">
+        <div class="rc-kicker">Post-event recap · 10 December 2026</div>
+        <h1 class="rc-title">Amazon <em>Smbhav</em> 2026</h1>
+        <div class="rc-rule"></div>
+        <p class="rc-sub">One day, one floor, thousands of sellers. Here’s how it went.</p>
+      </section>
+      <section class="rc-scene" id="rc-reg">
+        <div><div class="rc-kicker">01 · The build-up</div>
+          <div class="rc-num"><span class="rc-final" data-draw="kpi" data-source="kpis" data-field="registrations" data-row="0">—</span><span class="rc-count" data-draw="rccount" data-field="registrations" aria-hidden="true"></span></div>
+          <div class="rc-label">people registered</div>
+          <p class="rc-sub">over nine weeks of sign-ups, building to a final-fortnight surge.</p></div>
+        <div class="rc-viz rc-spark" data-draw="rcspark" data-source="reg_daily" aria-hidden="true"></div>
+      </section>
+      <section class="rc-scene" id="rc-in">
+        <div><div class="rc-kicker">02 · On the day</div>
+          <div class="rc-num"><span class="rc-final" data-draw="kpi" data-source="kpis" data-field="checked_in" data-row="0">—</span><span class="rc-count" data-draw="rccount" data-field="checked_in" aria-hidden="true"></span></div>
+          <div class="rc-label">walked through the doors</div>
+          <p class="rc-sub"><span data-draw="kpi" data-source="kpis" data-field="show_rate" data-row="0" data-fmt="pct">—</span> of confirmed tickets turned up.</p></div>
+        <div class="rc-viz rc-dots" data-draw="rcdots" data-source="kpis" aria-hidden="true"></div>
+      </section>
+      <section class="rc-scene" id="rc-floor">
+        <div><div class="rc-kicker">03 · On the floor</div>
+          <div class="rc-num"><span class="rc-final" data-draw="kpi" data-source="kpis" data-field="floor_visits" data-row="0">—</span><span class="rc-count" data-draw="rccount" data-field="floor_visits" aria-hidden="true"></span></div>
+          <div class="rc-label">booth and activity zone visits</div>
+          <p class="rc-sub"><span data-draw="kpi" data-source="kpis" data-field="booth_visits" data-row="0">—</span> at partner and Gold booths, <span data-draw="kpi" data-source="kpis" data-field="zone_visits" data-row="0">—</span> at activity zones. <span data-draw="kpi" data-source="kpis" data-field="engaged_pct" data-row="0" data-fmt="pct">—</span> of attendees joined in.</p></div>
+        <div class="rc-viz rc-booths" data-draw="rcbooths" data-source="booths" aria-hidden="true"></div>
+      </section>
+      <section class="rc-scene" id="rc-game">
+        <div><div class="rc-kicker">04 · Game on</div>
+          <div class="rc-num"><span class="rc-final" data-draw="kpi" data-source="kpis" data-field="players" data-row="0">—</span><span class="rc-count" data-draw="rccount" data-field="players" aria-hidden="true"></span></div>
+          <div class="rc-label">played the venue game</div>
+          <p class="rc-sub">Top score: <span data-draw="kpi" data-source="kpis" data-field="top_points" data-row="0">—</span> points.</p></div>
+        <div class="rc-viz rc-bars" data-draw="rcbars" data-source="points_dist" aria-hidden="true"></div>
+      </section>
+      <section class="rc-scene" id="rc-wa">
+        <div><div class="rc-kicker">05 · Always connected</div>
+          <div class="rc-num"><span class="rc-final" data-draw="kpi" data-source="kpis" data-field="wa_read_pct" data-row="0" data-fmt="pct">—</span><span class="rc-count" data-draw="rccount" data-field="wa_read_pct" data-fmt="pct" aria-hidden="true"></span></div>
+          <div class="rc-label">of WhatsApp messages read</div>
+          <p class="rc-sub"><span data-draw="kpi" data-source="kpis" data-field="wa_messages" data-row="0">—</span> messages to <span data-draw="kpi" data-source="kpis" data-field="wa_guests" data-row="0">—</span> guests, from every zone and booth.</p></div>
+        <div class="rc-viz rc-ring" data-draw="rcring" data-source="kpis" aria-hidden="true"></div>
+      </section>
+      <section class="rc-scene" id="rc-cert">
+        <div><div class="rc-kicker">06 · The finish line</div>
+          <div class="rc-num"><span class="rc-final" data-draw="kpi" data-source="kpis" data-field="certificates" data-row="0">—</span><span class="rc-count" data-draw="rccount" data-field="certificates" aria-hidden="true"></span></div>
+          <div class="rc-label">certificates collected</div>
+          <p class="rc-sub">Rated <span data-draw="kpi" data-source="kpis" data-field="cert_rating" data-row="0" data-fmt="dec2">—</span> out of 5 by those who received one.</p></div>
+        <div class="rc-viz rc-stars" data-draw="rcstars" data-source="kpis" aria-hidden="true"></div>
+      </section>
+      <section class="rc-scene rc-end" id="rc-end">
+        <div class="rc-kicker">That’s a wrap</div>
+        <div class="rc-title" style="font-size:clamp(28px,4.6vw,48px)">Smbhav 2026, <em>by the numbers</em></div>
+        <div class="rc-grid">
+          <div class="rc-stat" style="--d:.1s"><b data-draw="kpi" data-source="kpis" data-field="registrations" data-row="0">—</b><small>registered</small></div>
+          <div class="rc-stat" style="--d:.2s"><b data-draw="kpi" data-source="kpis" data-field="checked_in" data-row="0">—</b><small>checked in</small></div>
+          <div class="rc-stat" style="--d:.3s"><b data-draw="kpi" data-source="kpis" data-field="floor_visits" data-row="0">—</b><small>booth &amp; zone visits</small></div>
+          <div class="rc-stat" style="--d:.4s"><b data-draw="kpi" data-source="kpis" data-field="players" data-row="0">—</b><small>game players</small></div>
+          <div class="rc-stat" style="--d:.5s"><b data-draw="kpi" data-source="kpis" data-field="wa_read_pct" data-row="0" data-fmt="pct">—</b><small>WhatsApp read rate</small></div>
+          <div class="rc-stat" style="--d:.6s"><b data-draw="kpi" data-source="kpis" data-field="certificates" data-row="0">—</b><small>certificates</small></div>
+        </div>
+      </section>
+    </div>
+    <div class="rc-bar">
+      <div class="rc-segs" role="group" aria-label="Recap scenes">
+        <button type="button" class="rc-seg cur" aria-label="Intro"></button><button type="button" class="rc-seg" aria-label="Registrations"></button><button type="button" class="rc-seg" aria-label="Check-ins"></button><button type="button" class="rc-seg" aria-label="Floor visits"></button><button type="button" class="rc-seg" aria-label="Venue game"></button><button type="button" class="rc-seg" aria-label="WhatsApp"></button><button type="button" class="rc-seg" aria-label="Certificates"></button><button type="button" class="rc-seg" aria-label="Summary"></button>
+      </div>
+      <button type="button" class="rc-replay">↻ Replay</button>
+    </div>
+    <span class="rc-ctl" data-draw="reelctl"></span>
+  </header>
+  <nav class="sm-nav" aria-label="Sections">
+    <a href="#who">Who came</a><a href="#buzz">How it built up</a><a href="#floor">Where people went</a><a href="#engage">Engagement</a><a href="#voice">What attendees said</a><a href="#sources">Sources &amp; checks</a>
+  </nav>
+  <p class="sm-intro" id="intro">Every number on this page comes from the event’s own data exports and was re-counted by a second, independent script. Each tile and chart names its source file; the full list is under <a href="#sources">Sources &amp; checks</a>.</p>
+
+  <section class="sm-kpis" id="kpis" aria-label="Headline figures">
+    <div class="sm-kpi" id="kpi-reg" style="--sm-k:var(--az-orange)"><div class="sm-kpi-l">Registrations</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="registrations" data-row="0">—</div><div class="sm-kpi-s">7 Oct – 10 Dec 2026</div><div class="sm-kpi-src">Registrations file › Total Registrations</div></div>
+    <div class="sm-kpi" id="kpi-checkin" style="--sm-k:var(--az-ink)"><div class="sm-kpi-l">Checked in (badge printed)</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="checked_in" data-row="0">—</div><div class="sm-kpi-s"><span data-draw="kpi" data-source="kpis" data-field="show_rate" data-row="0" data-fmt="pct">—</span> of confirmed tickets</div><div class="sm-kpi-src">Attendee file › Non-Amazon Attendees + Amazon Employees</div></div>
+    <div class="sm-kpi" id="kpi-booth" style="--sm-k:var(--az-teal)"><div class="sm-kpi-l">Booth visits</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="booth_visits" data-row="0">—</div><div class="sm-kpi-s"><span data-draw="kpi" data-source="kpis" data-field="visits_per_visitor" data-row="0" data-fmt="dec">—</span> booths per visitor</div><div class="sm-kpi-src">Attendee file › Partner Booth Visits</div></div>
+    <div class="sm-kpi" id="kpi-zones" style="--sm-k:var(--az-orange)"><div class="sm-kpi-l">Activity zone visits</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="zone_visits" data-row="0">—</div><div class="sm-kpi-s"><span data-draw="kpi" data-source="kpis" data-field="zone_visitors" data-row="0">—</span> people across <span data-draw="kpi" data-source="kpis" data-field="zones" data-row="0">—</span> zones</div><div class="sm-kpi-src">Zone scan file (data-booth.csv)</div></div>
+    <div class="sm-kpi" id="kpi-keynote" style="--sm-k:var(--az-ink)"><div class="sm-kpi-l">Keynote audience</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="keynote_pm" data-row="0">—</div><div class="sm-kpi-s">afternoon · <span data-draw="kpi" data-source="kpis" data-field="keynote_am" data-row="0">—</span> in the morning</div><div class="sm-kpi-src">Zone scan file › keynote entry scans</div></div>
+    <div class="sm-kpi" id="kpi-players" style="--sm-k:var(--az-orange)"><div class="sm-kpi-l">Venue game players</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="players" data-row="0">—</div><div class="sm-kpi-s">Top score <span data-draw="kpi" data-source="kpis" data-field="top_points" data-row="0">—</span> points</div><div class="sm-kpi-src">Registrations file › Leaderboard</div></div>
+    <div class="sm-kpi" id="kpi-wa" style="--sm-k:var(--az-teal)"><div class="sm-kpi-l">WhatsApp messages read</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="wa_read_pct" data-row="0" data-fmt="pct">—</div><div class="sm-kpi-s">to <span data-draw="kpi" data-source="kpis" data-field="wa_guests" data-row="0">—</span> unique guests</div><div class="sm-kpi-src">WhatsApp report › Raw Data</div></div>
+    <div class="sm-kpi" id="kpi-cert" style="--sm-k:var(--az-ink)"><div class="sm-kpi-l">Certificates collected</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="certificates" data-row="0">—</div><div class="sm-kpi-s">rated <span data-draw="kpi" data-source="kpis" data-field="cert_rating" data-row="0" data-fmt="dec2">—</span> / 5</div><div class="sm-kpi-src">Attendee file › Non-Amazon Attendees</div></div>
+    <div class="sm-kpi" id="kpi-benefits" style="--sm-k:var(--az-orange)"><div class="sm-kpi-l">Partner benefits claimed</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="benefit_claims" data-row="0">—</div><div class="sm-kpi-s">by <span data-draw="kpi" data-source="kpis" data-field="benefit_sellers" data-row="0">—</span> sellers</div><div class="sm-kpi-src">Benefits file (data-1797229931027.csv)</div></div>
+    <div class="sm-kpi" id="kpi-rating" style="--sm-k:var(--az-teal)"><div class="sm-kpi-l">Overall rating</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="overall_rating" data-row="0" data-fmt="dec2">—</div><div class="sm-kpi-s"><span data-draw="kpi" data-source="kpis" data-field="pct_5star" data-row="0" data-fmt="pct">—</span> gave 5 stars (<span data-draw="kpi" data-source="kpis" data-field="feedback_n" data-row="0">—</span> responses)</div><div class="sm-kpi-src">Attendee file › feedback form answers</div></div>
+    <div class="sm-kpi" id="kpi-profiles" style="--sm-k:var(--az-orange)"><div class="sm-kpi-l">App profiles completed</div><div class="sm-kpi-v dash-skeleton" data-draw="kpi" data-source="kpis" data-field="profiles" data-row="0">—</div><div class="sm-kpi-s">mostly before the event, from 27 Nov</div><div class="sm-kpi-src">Zone scan file › Complete Profile</div></div>
+  </section>
+
+  <section class="sm-wins" id="wins" aria-label="Standout achievements">
+    <div class="sm-win" id="win-sellers"><div class="sm-win-n"><span data-draw="pctv" data-source="segments" data-field="show_pct" data-where="segment=Amazon sellers">—</span></div><div class="sm-win-t"><b>of registered Amazon sellers turned up</b> on the day, well above typical in-person event turnout.<span class="sm-win-src">Registrations file matched to Attendee file</span></div></div>
+    <div class="sm-win" id="win-reach"><div class="sm-win-n"><span data-draw="kpi" data-source="kpis" data-field="engaged_pct" data-row="0" data-fmt="pct">—</span></div><div class="sm-win-t"><b>of checked-in attendees scanned at least one booth or activity zone</b>; those who scanned made <span data-draw="kpi" data-source="kpis" data-field="spots_per_person" data-row="0" data-fmt="dec">—</span> stops each on average.<span class="sm-win-src">Attendee file + Zone scan file</span></div></div>
+    <div class="sm-win" id="win-peak"><div class="sm-win-n"><span data-draw="peakv" data-source="peak_hour" data-field="visits" data-row="0">—</span></div><div class="sm-win-t"><b>booth visits in the busiest hour</b>, <span data-draw="peakh">—</span>, with the floor busy right through lunch.<span class="sm-win-src">Attendee file › Partner Booth Visits</span></div></div>
+    <div class="sm-win" id="win-cert"><div class="sm-win-n"><span data-draw="pctv" data-source="ratings" data-field="pct_top2" data-where="dimension=Certificate moment">—</span></div><div class="sm-win-t"><b>rated the certificate moment 4 or 5 stars</b>, across <span data-draw="certn" data-source="ratings" data-field="n" data-where="dimension=Certificate moment">—</span> ratings.<span class="sm-win-src">Attendee file › certificate ratings</span></div></div>
+  </section>
+
+  <section class="sm-sec" id="who">
+    <h2>Who came</h2>
+    <p>From sign-up to certificate, and how each audience segment turned up on the day.</p>
+    <div class="sm-grid">
+      <div class="sm-card" id="card-funnel">
+        <h3>Attendee journey</h3>
+        <div class="sm-src">Source: <b>Registrations file</b> (registrations, payments, leaderboard) and <b>Attendee file</b> (badges, certificates)</div>
+        <p class="sm-note">People at each stage; the share is of all registrations. Game players include app users whose badge wasn't printed, such as Amazon staff.</p>
+        <div class="sm-chart dash-skeleton" data-draw="funnel" data-source="funnel"></div>
+      </div>
+      <div class="sm-card" id="card-segments">
+        <h3>Registered vs. checked in, by segment</h3>
+        <div class="sm-src">Source: <b>Registrations file</b> › Total Registrations (attendee type), matched by email to the <b>Attendee file</b> check-in lists</div>
+        <p class="sm-note">Grey bar: registered. Orange bar: checked in. Matched on email.</p>
+        <div class="sm-chart dash-skeleton" data-draw="segments" data-source="segments"></div>
+      </div>
+      <div class="sm-card sm-wide" id="card-tickets">
+        <h3>How tickets were issued</h3>
+        <div class="sm-src">Source: <b>Registrations file</b> › Successful Payments (coupon %) and Complimentary</div>
+        <p class="sm-note">Successful payments plus complimentary invites.</p>
+        <div class="sm-chart dash-skeleton" style="min-height:80px" data-draw="tickets" data-source="ticket_mix"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sm-sec" id="buzz">
+    <h2>How it built up</h2>
+    <p>Registrations over nine weeks, then the morning rush at the gates.</p>
+    <div class="sm-grid">
+      <div class="sm-card" id="card-regs">
+        <h3>Registrations per day</h3>
+        <div class="sm-src">Source: <b>Registrations file</b> › Total Registrations (“Registered At” time)</div>
+        <p class="sm-note" data-draw="regpeak">—</p>
+        <div class="sm-chart dash-skeleton" data-draw="regs" data-source="reg_daily"></div>
+        <div class="sm-legend"><span><i style="background:var(--az-orange)"></i>Daily registrations</span><span><i style="background:var(--az-ink);outline:1px solid var(--color-fg-muted)"></i>Running total (right axis)</span></div>
+      </div>
+      <div class="sm-card" id="card-checkins">
+        <h3>Check-ins through the day, 10 Dec</h3>
+        <div class="sm-src">Source: <b>Attendee file</b> › Non-Amazon Attendees (badge print time). Shows the <span data-draw="kpi" data-source="kpis" data-field="badges_event_day" data-row="0">—</span> badges printed on 10 Dec; the rest were pre-printed on 8–9 Dec.</div>
+        <p class="sm-note" data-draw="checkpeak">—</p>
+        <div class="sm-chart dash-skeleton" data-draw="checkins" data-source="checkins"></div>
+      </div>
+      <div class="sm-card sm-wide" id="card-keynotes">
+        <h3>Keynote audiences filling the hall</h3>
+        <div class="sm-src">Source: <b>Zone scan file</b> › “Keynote Entry before 9:30 AM” and “Keynote Enter 1:45 to 2:15 PM” scans</div>
+        <p class="sm-note">Entry scans every 15 minutes on 10 December. <span data-draw="kpi" data-source="kpis" data-field="keynote_am" data-row="0">—</span> came in for the morning keynote and <span data-draw="kpi" data-source="kpis" data-field="keynote_pm" data-row="0">—</span> for the afternoon one.</p>
+        <div class="sm-chart dash-skeleton" data-draw="keynotes" data-source="keynote_entries"></div>
+        <div class="sm-legend"><span><i style="background:var(--az-orange)"></i>Morning keynote</span><span><i style="background:#37475A"></i>Afternoon keynote</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sm-sec" id="floor">
+    <h2>Where people went</h2>
+    <p>Heatmaps of the event floor hour by hour on 10 December. Darker cells mean more visitors in that hour.</p>
+    <div class="sm-grid">
+      <div class="sm-card sm-wide" id="card-boothheat">
+        <h3>Partner &amp; Gold booth visits by hour</h3>
+        <div class="sm-src">Source: <b>Attendee file</b> › Partner Booth Visits (one row per scan). Cells cover 10 Dec, 8 AM – 6 PM; the Total column counts every scan.</div>
+        <p class="sm-note">★ marks a Gold booth. Booths are ordered by total visits (right column). The outlined cell is each booth’s busiest hour. Hours run 8 AM – 6 PM.</p>
+        <div class="sm-chart sm-tall dash-skeleton" data-draw="boothheat" data-source="booth_heat booths"></div>
+      </div>
+      <div class="sm-card sm-wide" id="card-actheat">
+        <h3>Activity zone visitors by hour</h3>
+        <div class="sm-src">Source: <b>Zone scan file</b> (data-booth.csv), excluding registration, keynote and profile scans. Cells cover 10 Dec, 8 AM – 6 PM; the Visitors column counts the whole day.</div>
+        <p class="sm-note">Attendees scanned in at each activity zone, counted once per zone at their first scan. The outlined cell is each zone’s busiest hour. Right column: unique visitors for the whole day.</p>
+        <div class="sm-chart dash-skeleton" style="min-height:300px" data-draw="actheat" data-source="zone_heat zones"></div>
+      </div>
+      <div class="sm-card" id="card-perperson">
+        <h3>How many stops each attendee made</h3>
+        <div class="sm-src">Source: <b>Attendee file</b> › Partner Booth Visits plus <b>Zone scan file</b>, joined on attendee ID</div>
+        <p class="sm-note">Attendees grouped by the number of different booths and activity zones they scanned.</p>
+        <div class="sm-chart dash-skeleton" data-draw="perperson" data-source="spots_per_person"></div>
+      </div>
+      <div class="sm-card" id="card-benefits">
+        <h3>Partner benefits sellers claimed</h3>
+        <div class="sm-src">Source: <b>Benefits file</b> (data-1797229931027.csv), one row per seller, benefits column split</div>
+        <p class="sm-note">Claims per partner offer; one seller can claim several.</p>
+        <div class="sm-chart dash-skeleton" data-draw="benefits" data-source="benefits"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sm-sec" id="engage">
+    <h2>Engagement</h2>
+    <p>WhatsApp nudges sent from every zone, booth and the Seller Café, and the venue game that kept people moving.</p>
+    <div class="sm-grid">
+      <div class="sm-card sm-wide" id="card-activities">
+        <h3>Every zone, booth and Seller Café touchpoint</h3>
+        <div class="sm-src">Source: <b>WhatsApp report</b> › Raw Data. Totals match the report’s own Summary sheet.</div>
+        <p class="sm-note">Unique guests messaged and the share of messages they opened. Green: 85%+ read; orange: under 80%.</p>
+        <div class="sm-tw">
+          <table class="sm-table">
+            <thead><tr><th>Activity</th><th>Area</th><th class="n">Unique guests</th><th class="n">Messages</th><th>Read rate</th></tr></thead>
+            <tbody data-draw="acttable"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="sm-card" id="card-points">
+        <h3>Venue game: players by points</h3>
+        <div class="sm-src">Source: <b>Registrations file</b> › Leaderboard (till 5 PM 10 Dec)</div>
+        <p class="sm-note">Leaderboard as of 5 PM, 10 Dec. Orange: the 800+ elite.</p>
+        <div class="sm-chart dash-skeleton" data-draw="points" data-source="points_dist"></div>
+      </div>
+      <div class="sm-card" id="card-leaders">
+        <h3>Top 10 on the leaderboard</h3>
+        <div class="sm-src">Source: <b>Registrations file</b> › Leaderboard (till 5 PM 10 Dec)</div>
+        <p class="sm-note">As of 5 PM, 10 Dec.</p>
+        <div class="sm-tw">
+          <table class="sm-table">
+            <thead><tr><th>#</th><th>Name</th><th>Business</th><th class="n">Points</th></tr></thead>
+            <tbody data-draw="leaders"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sm-sec" id="voice">
+    <h2>What attendees said</h2>
+    <p>Post-event feedback and certificate ratings.</p>
+    <div class="sm-grid">
+      <div class="sm-card sm-wide" id="card-ratings">
+        <h3>Ratings heatmap: share of responses at each star level</h3>
+        <div class="sm-src">Source: <b>Attendee file</b> › Non-Amazon Attendees (certificate rating and feedback form columns). Number in brackets = responses.</div>
+        <p class="sm-note">Each row adds to 100%. The certificate rating came from the certificate screen; the rest from the feedback form.</p>
+        <div class="sm-chart dash-skeleton" style="min-height:260px" data-draw="ratings" data-source="ratings"></div>
+      </div>
+      <div class="sm-card sm-wide" id="card-loved">
+        <h3>Best parts vs. what to improve</h3>
+        <div class="sm-src">Source: <b>Attendee file</b> › Non-Amazon Attendees (“Best Parts” and “Improvements” answers)</div>
+        <p class="sm-note">Mentions in the feedback form; respondents could pick several.</p>
+        <div class="sm-two">
+          <div><h4>Best parts</h4><div class="sm-chart dash-skeleton" data-draw="best" data-source="best_parts"></div></div>
+          <div><h4>Could be better</h4><div class="sm-chart dash-skeleton" data-draw="improve" data-source="improvements"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sm-sec" id="sources">
+    <h2>Sources &amp; checks</h2>
+    <p>Five files exported from the event’s systems feed this page. One script calculated every figure; a second, separate script then re-counted each one from the raw files, and every headline figure matched.</p>
+    <div class="sm-legend-files">
+      <div class="sm-file"><b>Registrations file</b>Registrations, payments, complimentary tickets and the game leaderboard.<br><code>Smbhav_2026_Registrations_Payments_Leaderboard.xlsx</code></div>
+      <div class="sm-file"><b>Attendee file</b>Badge check-ins, certificates, feedback answers and partner booth scans.<br><code>Smbhav_2026_Attendee_Data.xlsx</code></div>
+      <div class="sm-file"><b>Zone scan file</b>Activity zone, keynote hall, registration desk and app profile scans.<br><code>data-booth.csv</code></div>
+      <div class="sm-file"><b>WhatsApp report</b>Every WhatsApp message sent from zones, booths and the Seller Café, with read status.<br><code>Amazon_Smbhav_2026_-_Activity_Engagement_Report.xlsx</code></div>
+      <div class="sm-file"><b>Benefits file</b>Partner benefits each seller claimed.<br><code>data-1797229931027.csv</code></div>
+    </div>
+    <div class="sm-grid">
+      <div class="sm-card sm-wide" id="card-sources">
+        <h3>What each sheet feeds, and the audit result</h3>
+        <p class="sm-note">Rows = records in the sheet as received. Check = result of the independent re-count.</p>
+        <div class="sm-tw">
+          <table class="sm-table">
+            <thead><tr><th>File</th><th>Sheet</th><th class="n">Rows</th><th>Feeds these figures</th><th>Check</th></tr></thead>
+            <tbody data-draw="srctable"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="sm-card sm-wide" id="card-gaps">
+        <h3>Things to know when reading these numbers</h3>
+        <ul class="sm-gaps">
+          <li><b data-draw="kpi" data-source="kpis" data-field="players_not_checked_in" data-row="0">—</b> venue game players aren’t on the check-in lists (for example Amazon staff, whose badges were tracked separately), which is why game players outnumber check-ins.</li>
+          <li><b data-draw="kpi" data-source="kpis" data-field="engaged" data-row="0">—</b> people scanned at least one booth or activity zone. <b data-draw="kpi" data-source="kpis" data-field="engaged_checked_in" data-row="0">—</b> of them are on the check-in lists; the <b data-draw="kpi" data-source="kpis" data-field="engaged_pct" data-row="0" data-fmt="pct">—</b> engagement share uses only those.</li>
+          <li>The feedback form was answered by <b data-draw="kpi" data-source="kpis" data-field="feedback_n" data-row="0">—</b> people, <b data-draw="kpi" data-source="kpis" data-field="feedback_rate" data-row="0" data-fmt="pct">—</b> of non-Amazon attendees, so those ratings reflect a small sample. The certificate rating has a much larger base.</li>
+          <li>Amazon employee check-ins come only from the Amazon staff list (<b data-draw="kpi" data-source="kpis" data-field="amazon_staff" data-row="0">—</b> people), so the Amazon employees segment shows a low turnout.</li>
+          <li>Booth and activity zone counts are scans. A visit without a scan isn’t counted.</li>
+          <li>The WhatsApp table counts guests who were messaged. It is a separate measure from the scan counts.</li>
+          <li>Registrations with no attendee type are grouped under “Others”.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <details class="sm-foot" id="notes">
+    <summary>Definitions: how each number is counted</summary>
+    <ul>
+      <li>Checked in = a badge was printed for the attendee (non-Amazon attendees) plus the Amazon employee list.</li>
+      <li>Booth visits = scans at partner and Gold booths. Heatmaps use 10 December, 8 AM – 6 PM; totals include every scan, including 2 made before event day.</li>
+      <li>Activity zone visits = scans at activity zones, counted once per attendee per zone. Game show and festival quest awards logged through the points system are counted once per attendee too.</li>
+      <li>Keynote audience = entry scans at the keynote hall. Engaged attendees = people who scanned at least one booth or activity zone, as a share of those checked in.</li>
+      <li>The WhatsApp table counts guests who were messaged, which is separate from the scan counts above.</li>
+      <li>WhatsApp figures exclude general broadcasts (gift cards, keynote takeaways, check-in confirmations). Read rate = messages opened ÷ messages sent.</li>
+      <li>Segments come from the type each person picked at registration; check-ins are matched on email.</li>
+      <li>Only counts are stored here: no names, emails or phone numbers, apart from the public top-10 leaderboard.</li>
+    </ul>
+  </details>
+</div>
+
+<p class="site-foot">Amazon Smbhav 2026 · Post-event data recap · Built from the event's own exports</p>
+</main>
+<script src="app.js"></script>
+<script src="reel.js"></script>
+</body>
+</html>

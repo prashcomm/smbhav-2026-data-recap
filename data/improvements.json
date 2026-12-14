@@ -1,0 +1,36 @@
+{
+"rows": [
+{
+"area": "Food & beverage",
+"mentions": 62
+},
+{
+"area": "Crowds & queues",
+"mentions": 57
+},
+{
+"area": "Session content",
+"mentions": 34
+},
+{
+"area": "Nothing — all good",
+"mentions": 31
+},
+{
+"area": "Wayfinding",
+"mentions": 24
+},
+{
+"area": "App assistant",
+"mentions": 15
+},
+{
+"area": "Registration & check-in",
+"mentions": 14
+},
+{
+"area": "Sound & visibility",
+"mentions": 14
+}
+]
+}

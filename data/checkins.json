@@ -1,0 +1,188 @@
+{
+"rows": [
+{
+"time": "07:00",
+"badges": 4
+},
+{
+"time": "07:15",
+"badges": 4
+},
+{
+"time": "07:30",
+"badges": 2
+},
+{
+"time": "07:45",
+"badges": 1
+},
+{
+"time": "08:00",
+"badges": 83
+},
+{
+"time": "08:15",
+"badges": 65
+},
+{
+"time": "08:30",
+"badges": 142
+},
+{
+"time": "08:45",
+"badges": 120
+},
+{
+"time": "09:00",
+"badges": 193
+},
+{
+"time": "09:15",
+"badges": 215
+},
+{
+"time": "09:30",
+"badges": 205
+},
+{
+"time": "09:45",
+"badges": 200
+},
+{
+"time": "10:00",
+"badges": 131
+},
+{
+"time": "10:15",
+"badges": 116
+},
+{
+"time": "10:30",
+"badges": 130
+},
+{
+"time": "10:45",
+"badges": 127
+},
+{
+"time": "11:00",
+"badges": 139
+},
+{
+"time": "11:15",
+"badges": 96
+},
+{
+"time": "11:30",
+"badges": 87
+},
+{
+"time": "11:45",
+"badges": 66
+},
+{
+"time": "12:00",
+"badges": 92
+},
+{
+"time": "12:15",
+"badges": 80
+},
+{
+"time": "12:30",
+"badges": 68
+},
+{
+"time": "12:45",
+"badges": 32
+},
+{
+"time": "13:00",
+"badges": 26
+},
+{
+"time": "13:15",
+"badges": 18
+},
+{
+"time": "13:30",
+"badges": 18
+},
+{
+"time": "13:45",
+"badges": 22
+},
+{
+"time": "14:00",
+"badges": 16
+},
+{
+"time": "14:15",
+"badges": 19
+},
+{
+"time": "14:30",
+"badges": 9
+},
+{
+"time": "14:45",
+"badges": 9
+},
+{
+"time": "15:00",
+"badges": 11
+},
+{
+"time": "15:15",
+"badges": 4
+},
+{
+"time": "15:30",
+"badges": 4
+},
+{
+"time": "15:45",
+"badges": 2
+},
+{
+"time": "16:00",
+"badges": 4
+},
+{
+"time": "16:15",
+"badges": 4
+},
+{
+"time": "16:30",
+"badges": 5
+},
+{
+"time": "16:45",
+"badges": 10
+},
+{
+"time": "17:00",
+"badges": 7
+},
+{
+"time": "17:15",
+"badges": 1
+},
+{
+"time": "17:30",
+"badges": 2
+},
+{
+"time": "17:45",
+"badges": 7
+},
+{
+"time": "18:00",
+"badges": 1
+},
+{
+"time": "18:15",
+"badges": 1
+}
+]
+}

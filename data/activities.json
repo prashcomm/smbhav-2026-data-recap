@@ -1,0 +1,130 @@
+{
+"rows": [
+{
+"section": "Activity Zones",
+"activity": "Seller Recognition (Slingshot)",
+"guests": 1104,
+"messages": 1107,
+"read_pct": 88.3
+},
+{
+"section": "Activity Zones",
+"activity": "Build Your AI Agent",
+"guests": 1038,
+"messages": 1229,
+"read_pct": 84.7
+},
+{
+"section": "Activity Zones",
+"activity": "Global Selling",
+"guests": 828,
+"messages": 830,
+"read_pct": 88.0
+},
+{
+"section": "Activity Zones",
+"activity": "The Stage is Yours",
+"guests": 742,
+"messages": 745,
+"read_pct": 87.8
+},
+{
+"section": "Seller Café",
+"activity": "Meeting confirmation",
+"guests": 661,
+"messages": 681,
+"read_pct": 88.8
+},
+{
+"section": "Gold Booths",
+"activity": "Vine (ATUI)",
+"guests": 582,
+"messages": 582,
+"read_pct": 87.5
+},
+{
+"section": "Gold Booths",
+"activity": "Amazon Business",
+"guests": 559,
+"messages": 560,
+"read_pct": 87.9
+},
+{
+"section": "Gold Booths",
+"activity": "Physicswala",
+"guests": 454,
+"messages": 454,
+"read_pct": 85.0
+},
+{
+"section": "Gold Booths",
+"activity": "MCF",
+"guests": 421,
+"messages": 422,
+"read_pct": 86.7
+},
+{
+"section": "Gold Booths",
+"activity": "Automotive & Vehicles",
+"guests": 335,
+"messages": 335,
+"read_pct": 87.5
+},
+{
+"section": "Gold Booths",
+"activity": "Base",
+"guests": 327,
+"messages": 328,
+"read_pct": 90.9
+},
+{
+"section": "Activity Zones",
+"activity": "Prime Video",
+"guests": 280,
+"messages": 289,
+"read_pct": 85.8
+},
+{
+"section": "Gold Booths",
+"activity": "Wee Bee",
+"guests": 249,
+"messages": 249,
+"read_pct": 86.3
+},
+{
+"section": "Activity Zones",
+"activity": "Sustainability – Bio Fuel & Renewable Packaging",
+"guests": 190,
+"messages": 190,
+"read_pct": 89.5
+},
+{
+"section": "Activity Zones",
+"activity": "Seller Game Show",
+"guests": 157,
+"messages": 157,
+"read_pct": 83.4
+},
+{
+"section": "Activity Zones",
+"activity": "Great Indian Festival Quest",
+"guests": 144,
+"messages": 146,
+"read_pct": 78.8
+},
+{
+"section": "Seller Café",
+"activity": "Slot reminder",
+"guests": 94,
+"messages": 102,
+"read_pct": 84.3
+},
+{
+"section": "Gold Booths",
+"activity": "Simplified GST Registration",
+"guests": 49,
+"messages": 49,
+"read_pct": 75.5
+}
+]
+}

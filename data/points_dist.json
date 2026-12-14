@@ -1,0 +1,32 @@
+{
+"rows": [
+{
+"points": "<50",
+"players": 833
+},
+{
+"points": "50–99",
+"players": 338
+},
+{
+"points": "100–199",
+"players": 1092
+},
+{
+"points": "200–299",
+"players": 454
+},
+{
+"points": "300–499",
+"players": 329
+},
+{
+"points": "500–799",
+"players": 110
+},
+{
+"points": "800+",
+"players": 35
+}
+]
+}
