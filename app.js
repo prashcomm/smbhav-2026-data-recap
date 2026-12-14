@@ -98,6 +98,8 @@ window.SM.heat2 = function (el, o) {
     teal: ['#EAF6F6', '#BFE3E3', '#82C8CB', '#3FA3AA', '#007185', '#00434F']
   };
   const ramp = SCHEMES[o.scheme || 'orange'];
+  S.hmWatch(el, o);
+  if (el._hmMode === 'm') return o.stack ? S.heatStack(el, o, ramp) : S.heatList(el, o, ramp);
   el.replaceChildren();
   const W = Math.max(300, el.clientWidth);
   const n = o.cols.length, totW = o.totalLabel ? 96 : 0;
@@ -346,7 +348,7 @@ window.SM.heat2 = function (el, o) {
       rows: b.map((r) => ({ key: r.booth, label: (r.tier === 'Gold booth' ? '★ ' : '') + r.booth, total: f0(r.visits), n: Number(r.visits) })),
       cols: HOURS, get: (k, c) => m.get(k + '|' + c), colLabel: (c, w) => (w ? (c % 12 || 12) + (c < 12 ? ' AM' : ' PM') : S.hour(c)), colLong: S.hourLong, totalLabel: 'Total',
       tipText: (v) => f0(v) + ' booth visits in this hour', aria: 'Heatmap of booth visits by hour on 10 December', rowH: 28, peak: true,
-      scheme: 'orange', colTotals: 'All booths', totalValue: (r) => r.n, legendLow: 'Fewer visits', legendHigh: 'More visits'
+      scheme: 'orange', colTotals: 'All booths', unit: 'booth visits', totalValue: (r) => r.n, legendLow: 'Fewer visits', legendHigh: 'More visits'
     });
   });
 
@@ -357,7 +359,7 @@ window.SM.heat2 = function (el, o) {
     S.heat2(el, {
       rows: z.map((r) => ({ key: r.zone, label: r.zone, total: f0(r.visitors), n: Number(r.visitors) })),
       cols: HOURS, get: (k, c) => m.get(k + '|' + c), colLabel: (c, w) => (w ? (c % 12 || 12) + (c < 12 ? ' AM' : ' PM') : S.hour(c)), colLong: S.hourLong, totalLabel: 'Visitors',
-      scheme: 'teal', peak: true, colTotals: 'All zones', totalValue: (r) => r.n, legendLow: 'Fewer visitors', legendHigh: 'More visitors',
+      scheme: 'teal', peak: true, colTotals: 'All zones', unit: 'zone visitors', totalValue: (r) => r.n, legendLow: 'Fewer visitors', legendHigh: 'More visitors',
       tipText: (v) => f0(v) + ' visitors scanned in this hour', aria: 'Heatmap of activity zone visitors by hour', rowH: 30
     });
   });
@@ -468,7 +470,7 @@ window.SM.heat2 = function (el, o) {
     S.heat2(el, {
       rows: d.map((r) => ({ key: r.dimension, label: r.dimension + ' (' + f0(r.n) + ')', total: d3.format('.2f')(r.avg) + ' ★' })),
       cols: [1, 2, 3, 4, 5], get: (k, c) => m.get(k + '|' + c), colLabel: (c) => '★'.repeat(c), colLong: (c) => c + ' star' + (c > 1 ? 's' : ''),
-      totalLabel: 'Average', cellMin: 34, cellText: (v) => (v < 0.5 ? '<1%' : Math.round(v) + '%'), scheme: 'teal', legendLow: 'Fewer responses', legendHigh: 'More responses',
+      totalLabel: 'Average', stack: true, cellMin: 34, cellText: (v) => (v < 0.5 ? '<1%' : Math.round(v) + '%'), scheme: 'teal', legendLow: 'Fewer responses', legendHigh: 'More responses',
       tipText: (v) => d3.format('.1f')(v) + '% of responses', aria: 'Heatmap of rating distribution by aspect', rowH: 34
     });
   });

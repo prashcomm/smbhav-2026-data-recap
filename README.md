@@ -8,6 +8,7 @@ A static, self-contained site. It has no build step, no server code and no exter
 |---|---|
 | `index.html` | The page: markup, styles and the animated recap header |
 | `app.js` | Chart helpers and every chart, table and figure on the page |
+| `mobile-heat.js` | Phone layout for the heatmaps (ranked list + hour picker, stacked rating bars) |
 | `dash-shim.js` | Small loader that reads `data/*.json` and draws each `[data-draw]` element |
 | `reel.css`, `reel.js` | The motion-graphic recap intro |
 | `data/*.json` | 20 aggregated datasets, each shaped `{ "rows": [...] }` |

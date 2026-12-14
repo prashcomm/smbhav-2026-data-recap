@@ -115,6 +115,46 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg)}
 .sm-gaps{margin:0;padding-left:18px;font-size:13.5px;line-height:1.6}
 .sm-gaps b{font-variant-numeric:tabular-nums}
 .sm-ok{color:var(--az-green);font-weight:700}
+.hm-m{display:flex;flex-direction:column;gap:12px;font-size:13px}
+.hm-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.hm-k{font-weight:700;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--color-fg-muted)}
+.hm-hint{font-size:11.5px;color:var(--color-fg-muted)}
+.hm-pulse{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:3px;align-items:end}
+.hm-pb{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:3px;text-align:center;-webkit-tap-highlight-color:transparent;min-width:0}
+.hm-pv{font-size:10.5px;font-weight:700;height:13px;line-height:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hm-pw{height:60px;display:flex;align-items:flex-end}
+.hm-pbar{width:100%;border-radius:3px 3px 1px 1px;background:var(--hm-3);transition:background .15s}
+.hm-pulse.has .hm-pbar{background:var(--hm-1)}
+.hm-pb.on .hm-pbar{background:var(--az-ink)!important}
+.hm-pl{font-size:10.5px;color:var(--color-fg-muted);font-weight:600}
+.hm-pb.on .hm-pl{color:var(--color-fg);font-weight:800}
+.hm-pb:focus-visible{outline:2px solid var(--az-teal);outline-offset:2px;border-radius:3px}
+.hm-cap{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:30px;padding:6px 10px;border-radius:6px;background:color-mix(in srgb,var(--hm-1) 55%,var(--color-panel));font-size:12.5px;font-weight:700}
+.hm-reset,.hm-more{all:unset;cursor:pointer;font-size:12px;font-weight:700;color:var(--az-teal);padding:4px 10px;border-radius:4px;border:1px solid currentColor;white-space:nowrap}
+.hm-more{align-self:center}
+.hm-leg{font-size:11px;color:var(--color-fg-muted);line-height:1.6}
+.hm-grad{display:inline-block;width:40px;height:9px;border-radius:5px;vertical-align:-1px}
+.hm-pkk{display:inline-block;width:10px;height:10px;border-radius:2px;box-shadow:inset 0 0 0 1.5px var(--color-fg);vertical-align:-1px;margin-left:4px}
+.hm-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.hm-top{position:relative;display:grid;grid-template-columns:18px 1fr auto;gap:6px;align-items:center;padding:4px 6px;border-radius:4px;isolation:isolate}
+.hm-top::before{content:'';position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--hm-1);border-radius:4px;z-index:-1}
+.hm-rk{font-size:11px;font-weight:700;color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.hm-lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.hm-val{font-weight:800;font-variant-numeric:tabular-nums}
+.hm-row.z{opacity:.5}
+.hm-bot{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:4px 6px 0 30px}
+.hm-strip{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:2px}
+.hm-c{height:12px;border-radius:2px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--color-border-line) 70%,transparent);cursor:pointer}
+.hm-c.pk{box-shadow:inset 0 0 0 1.5px var(--color-fg)}
+.hm-c.on{outline:2px solid var(--az-ink);outline-offset:1px}
+.hm-peak{font-size:11px;color:var(--color-fg-muted);white-space:nowrap;min-width:66px;text-align:right}
+.hm-srow{display:flex;flex-direction:column;gap:4px}
+.hm-top2{display:flex;justify-content:space-between;gap:8px}
+.hm-sbar{display:flex;height:24px;border-radius:4px;overflow:hidden;gap:1px}
+.hm-sbar span{display:grid;place-items:center;font-size:10.5px;font-weight:700;font-variant-numeric:tabular-nums;min-width:2px}
+.hm-sleg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11px;color:var(--color-fg-muted)}
+.hm-sleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+@media (max-width:600px){.sm-chart.sm-tall{min-height:0}.sm-nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.sm-nav::-webkit-scrollbar{display:none}.sm-nav a{white-space:nowrap;flex:none}.sm-src{display:block;line-height:1.45}.sm-src::before{display:inline-block;margin-right:6px}}
 @media print{.sm-nav{position:static}.sm-sec{break-before:auto}}
 @media (prefers-reduced-motion: no-preference){.sm-hf,.sm-stack div{transition:width var(--cds-dur-slow) var(--cds-ease-out)}}
 </style>
@@ -413,6 +453,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg)}
 <p class="site-foot">Amazon Smbhav 2026 · Post-event data recap · Built from the event's own exports</p>
 </main>
 <script src="app.js"></script>
+<script src="mobile-heat.js"></script>
 <script src="reel.js"></script>
 </body>
 </html>
